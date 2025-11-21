@@ -1,0 +1,37 @@
+<script>
+    function Person(name, location) {
+        this.name = name;
+        this.location = location;
+    }
+
+    // Person 1
+    const person = new Person(
+        prompt("Enter your name (1)"),
+        prompt("Enter your location (1)")
+    );
+
+    // Person 2
+    const h = new Person(
+        prompt("Enter your name (2)"),
+        prompt("Enter your location (2)")
+    );
+
+    // Person 3
+    const e = new Person(
+        prompt("Enter your name (3)"),
+        prompt("Enter your location (3)")
+    );
+
+    // Output
+    document.write("<h3>Person 1</h3>");
+    document.write("Name: " + person.name + "<br>");
+    document.write("Location: " + person.location + "<br><br>");
+
+    document.write("<h3>Person 2</h3>");
+    document.write("Name: " + h.name + "<br>");
+    document.write("Location: " + h.location + "<br><br>");
+
+    document.write("<h3>Person 3</h3>");
+    document.write("Name: " + e.name + "<br>");
+    document.write("Location: " + e.location + "<br>");
+</script>
